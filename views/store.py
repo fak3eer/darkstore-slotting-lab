@@ -34,4 +34,4 @@ fig.update_yaxes(title_text="metres into the aisle (packing desk is at the botto
 show(fig_layout(fig, f"Units picked per day from each shelf bay — {choice}", None, None, 470, legend_top=False))
 st.caption("Each cell is one bay (4 shelf levels). Dark = busy. Aisles are 12.6 m deep but only 1.9 m apart, "
            "so pulling a basket into one aisle costs more depth than it saves sideways — why grouping backfires.")
-more("Report §4–5 (result 2) and slides 4–5.")
+more("Report Sec. V-B and slides 4–5.")

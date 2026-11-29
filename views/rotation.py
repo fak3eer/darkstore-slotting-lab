@@ -27,4 +27,4 @@ for c in cats:
     fig.add_trace(go.Scatter(x=[f"{h:02d}:00" for h in hours], y=hc[c] / hc.sum(axis=1) * 100, name=c.replace("_", " "),
                              stackgroup="one", mode="lines", line=dict(width=0.5)))
 show(fig_layout(fig, "Share of items picked, by category and hour (top 7 categories)", None, "% of items", 400))
-more("Report §5 (result 1) and slide 6.")
+more("Report Sec. V-A and slide 6.")
