@@ -30,4 +30,4 @@ show(fig_layout(fig, "How a move is priced vs what happens", "price the optimise
 st_c = e2.sort_values("reslots_per_day")
 import streamlit as st
 st.caption("Re-slotting less often hurts less: once a day " + f"+{st_c.iloc[0].vs_static_pct:.1f} %, every window +{st_c.iloc[-1].vs_static_pct:.1f} %. Never is best.")
-more("Report §5.4–5.5 and slide 9.")
+more("Report §5 (result 4) and slide 9.")

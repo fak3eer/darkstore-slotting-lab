@@ -31,4 +31,4 @@ else:
         fig.add_trace(go.Bar(x=["Dry days", "Rain days"], y=q.mean_fulfil, name=name, marker_color=col))
     fig.add_hline(y=180, line_dash="dash", line_color="#9B1C2C", annotation_text="3-minute target")
     show(fig_layout(fig, "Rain adds ~35 % more orders; the fixed layout copes better", None, "seconds", 380))
-more("Report §5.6–5.8 and slide 10.")
+more("Report §5 (result 5) and slide 10.")

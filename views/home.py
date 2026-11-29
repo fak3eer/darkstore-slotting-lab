@@ -28,4 +28,4 @@ fig = go.Figure(go.Bar(y=[POLICY_NAMES[p] for p in order], x=[s.loc[p, "mean_ful
 fig.add_vline(x=180, line_dash="dash", line_color="#9B1C2C", annotation_text="3-minute target", annotation_position="top")
 fig.update_xaxes(range=[0, 230])
 show(fig_layout(fig, "Average time to fill an order (21 test days, 4 pickers)", "seconds", None, 360, legend_top=False))
-more("Report §5 and slides 7–8.")
+more("Report §5 (result 3) and slides 7–8.")

@@ -16,7 +16,7 @@ page("The store", "Where should each item go?",
 cards([
     {"label": "Random shelves", "value": f"{r:.0f}", "unit": "m walked / order", "tone": "bad", "pill": "baseline"},
     {"label": "Fast movers near the desk", "value": f"{a:.0f}", "unit": "m", "tone": "warn", "pill": f"−{(1 - a / r) * 100:.0f} %"},
-    {"label": "Optimised layout", "value": f"{ls:.0f}", "unit": "m", "tone": "good", "pill": f"−{(1 - ls / a) * 100:.0f} % more"},
+    {"label": "Optimised layout", "value": f"{ls:.0f}", "unit": "m", "tone": "good", "pill": f"another −{(1 - ls / a) * 100:.0f} %"},
 ])
 
 choice = st.segmented_control("Layout", list(LAYOUT_KEYS), default="Optimised fixed layout", label_visibility="collapsed")
@@ -34,4 +34,4 @@ fig.update_yaxes(title_text="metres into the aisle (packing desk is at the botto
 show(fig_layout(fig, f"Units picked per day from each shelf bay — {choice}", None, None, 470, legend_top=False))
 st.caption("Each cell is one bay (4 shelf levels). Dark = busy. Aisles are 12.6 m deep but only 1.9 m apart, "
            "so pulling a basket into one aisle costs more depth than it saves sideways — why grouping backfires.")
-more("Report §3–4 and slides 4–5.")
+more("Report §4–5 (result 2) and slides 4–5.")

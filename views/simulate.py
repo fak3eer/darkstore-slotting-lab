@@ -42,4 +42,4 @@ with st.expander("Compare all six policies on this day"):
         rows.append({"Policy": POLICY_NAMES[p], "Mean (s)": f"{r['mean']:.0f}", "95th pct (s)": f"{r['p95']:.0f}",
                      "Late orders": f"{r['breach'] * 100:.1f} %", "Walk (m)": f"{r['walk']:.0f}"})
     st.dataframe(rows, hide_index=True, width="stretch")
-more("Report §3.5 and slide 7.")
+more("Report §4 (method) and slides 7–8.")
